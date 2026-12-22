@@ -29,19 +29,13 @@ ${[
 </g>
 </svg>
 <div class="north">${t("ش", "N")}<svg viewBox="0 0 20 26"><path fill="white" d="M10 0 0 26l10-6z"/><path fill="#06b6d4" d="M10 0v20l10 6z"/></svg></div>
-<output aria-live="off"></output>
+<output dir="ltr" aria-live="off"></output>
 </div>
 <div class="tools"><bdi dir="ltr">WGS84 / UTM 38N</bdi><div>${layers.map(([id, a, e]) => `<button aria-pressed="true" aria-controls="${id}">${t(a, e)}</button>`).join("")}</div></div>`;
   const map = host.querySelector(".map");
   function read(x, y) {
     map.querySelector("output").textContent =
-      (15.46 - y * 0.024).toFixed(5) +
-      "° " +
-      t("ش", "N") +
-      "   " +
-      (45.29 + x * 0.04).toFixed(5) +
-      "° " +
-      t("ق", "E");
+      "N " + (15.46 - y * 0.024).toFixed(5) + "° | E " + (45.29 + x * 0.04).toFixed(5) + "°";
   }
   read(0.5, 0.5);
   map.onpointermove = (e) => {

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 144" fill="none" stroke="#78deed" stroke-width="1.15" stroke-linejoin="round">
+<defs>
+<pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" opacity=".23"/></pattern>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" opacity=".6"/></pattern>
+</defs>
+<rect width="400" height="144" fill="url(#grid)" stroke="none"/><path d="M101 22H299V122H101ZM101 72H299M167 22V122M233 22V122"/><path stroke="#ffb332" stroke-dasharray="6 4" d="M66 72H334M167 0V144M233 0V144"/><circle cx="167" cy="72" r="12"/><circle cx="233" cy="72" r="12"/></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 144" fill="none" stroke="#78deed" stroke-width="1.15" stroke-linejoin="round">
+<defs>
+<pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" opacity=".23"/></pattern>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" opacity=".6"/></pattern>
+</defs>
+<rect width="400" height="144" fill="url(#grid)" stroke="none"/>
+<path d="M0 150Q197 48 400 150M0 159Q197 57 400 159"/><path d="M160 102 200 51 291 110Q220 91 160 102Z" stroke="#fdb438" fill="#f59e0b25"/>
+<g transform="translate(200 43) rotate(-16)"><rect x="-22" y="-17" width="44" height="34" fill="#17435c"/>
+<path d="M-22 0h-16m60 0h16M-13 18h26Q0 35-13 18Z" stroke="#ffba39"/>
+<rect x="-109" y="-13" width="17" height="26" fill="url(#hatch)"/>
+<rect x="-91" y="-13" width="17" height="26" fill="url(#hatch)"/>
+<rect x="-73" y="-13" width="17" height="26" fill="url(#hatch)"/>
+<rect x="-55" y="-13" width="17" height="26" fill="url(#hatch)"/>
+<rect x="38" y="-13" width="17" height="26" fill="url(#hatch)"/>
+<rect x="56" y="-13" width="17" height="26" fill="url(#hatch)"/>
+<rect x="74" y="-13" width="17" height="26" fill="url(#hatch)"/>
+<rect x="92" y="-13" width="17" height="26" fill="url(#hatch)"/></g>
+<path d="M110 113q40-14 57 10l19 22M263 104l-21 32h-67" opacity=".7"/>
+</svg>

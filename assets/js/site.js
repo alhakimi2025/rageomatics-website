@@ -29,11 +29,12 @@ function icon(name) {
   return `<svg class="icon ${name}" viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[name]}"/></svg>`;
 }
 function shell() {
-  const brand = `<a class="brand" dir="ltr" href="${base}"><svg viewBox="0 0 44 40" aria-hidden="true"><path fill="currentColor" d="M1 36 19 4h7L8 36zm12 0 14-25 16 25h-9l-7-12-7 12z"/><path fill="var(--gold)" d="M1 36Q25 21 43 34Q24 29 10 39z"/></svg>RAGEOMATICS</a>`;
+  const brand = `<a class="brand" dir="ltr" href="${base}"><img src="${new URL("assets/brand/logo.svg", root)}" width="198" height="40" alt="RAGEOMATICS"></a>`;
   const links = [
     ["", "الرئيسية", "Home"],
     ["#services", "الخدمات", "Services"],
     ["projects/", "المشاريع", "Projects"],
+    ["tools.html", "الأدوات", "Tools"],
     ["about.html", "من نحن", "About"],
     ["store/", "المتجر", "Store"],
     ["blog/", "المدونة", "Blog"],
@@ -55,7 +56,7 @@ function shell() {
   );
   document.body.insertAdjacentHTML(
     "beforeend",
-    `<footer><div class="container bar">${brand}<small>© ${new Date().getFullYear()} ${t("آر إي جيوماتكس. جميع الحقوق محفوظة.", "RAGEOMATICS. All rights reserved.")}</small><a href="mailto:ramzi@rageomatics.me">ramzi@rageomatics.me</a></div></footer>
+    `<footer><div class="container footLinks"><nav>${nav}</nav><a href="${base}contact.html">${t("تواصل معنا", "Contact us")} ${icon("arrow")}</a></div><div class="container bar">${brand.replace("<img ", '<img loading="lazy" ')}<small>© ${new Date().getFullYear()} ${t("آر إي جيوماتكس. جميع الحقوق محفوظة.", "RAGEOMATICS. All rights reserved.")}</small><a href="mailto:ramzi@rageomatics.me">ramzi@rageomatics.me</a></div></footer>
 <a class="quick" aria-label="${t("واتساب", "WhatsApp")}" href="https://wa.me/967771305123">${icon("whatsapp")}</a>`,
   );
   function sync() {
@@ -80,7 +81,7 @@ function shell() {
     if (e.target.closest("a,button") || e.target === drawer) drawer.close();
   };
   drawer.onclose = () => menu.setAttribute("aria-expanded", false);
-  matchMedia("(min-width: 1000px)").onchange = () => drawer.close();
+  matchMedia("(min-width: 1100px)").onchange = () => drawer.close();
   document.querySelectorAll("[data-icon]").forEach((el) => (el.outerHTML = icon(el.dataset.icon)));
 }
 shell();
@@ -101,24 +102,37 @@ async function load(target, name, render) {
   }
 }
 load($("#pillars"), "services", (items) => {
+  const satellite = items.find((item) => item.slug === "high-res-images");
+  const offer = satellite[lang];
+  $("#imagery").innerHTML =
+    `<a class="service imagery" href="contact.html?service=high-res-images"><div><small>${t("تغطية حديثة حسب التوفر", "Recent coverage on request")}</small><h3>${offer.title}</h3><p>${offer.description}</p><span>${t("اطلب فحص التغطية", "Check coverage")} ${icon("arrow")}</span></div><img src="${new URL("assets/previews/Building_footprints_marib.jpg", root)}" loading="lazy" alt="${t("صورة توضيحية للمنطقة", "Illustrative area map")}"><small>${t("خريطة توضيحية • لا تمثّل دقة المنتج", "Illustrative map • not a resolution sample")}</small></a>`;
   $("#pillars").innerHTML = items
+    .filter((item) => item !== satellite)
     .map(
-      ({ slug, icon: key, [lang]: s }) =>
-        `<a class="card service" href="contact.html?service=${slug}">${icon(key)}<h3>${s.title}</h3><p>${s.description}</p><span>${t("اطلب تسعيرة", "Request Quote")} ${icon("arrow")}</span></a>`,
+      ({ slug, [lang]: s }, index) =>
+        `<a class="card service" href="contact.html?service=${slug}"><div class="drawing"><img loading="lazy" width="400" height="144" alt="" src="${new URL("assets/drawings/" + slug + ".svg", root)}"><b dir="ltr">0${index + 1}</b></div><h3>${s.title}</h3><p>${s.description}</p><span>${t("اطلب تسعيرة", "Request Quote")} ${icon("arrow")}</span></a>`,
     )
     .join("");
 });
-const field = $("[name=service]");
-const slug = new URLSearchParams(location.search).get("service");
-if (slug)
-  load(field, "services", (items) => {
-    if (!field.value) field.value = items.find((item) => item.slug === slug)?.[lang].title || "";
-  });
+if ($("#parcel")) import("./survey.js").then(({ mountSurvey }) => mountSurvey(t));
+if ($("#coordinates")) import("./tools.js").then(({ mountTools }) => mountTools(t));
+if ($("#purchase"))
+  import("./requests.js").then(({ mountCheckout }) => mountCheckout($("#purchase"), t));
+load($("#rfq"), "services", (items) => {
+  import("./requests.js").then(({ mountQuote }) =>
+    mountQuote(
+      $("#rfq"),
+      items.map((item) => ({ slug: item.slug, title: item[lang].title })),
+      t,
+    ),
+  );
+});
 load($("#posts"), "posts", (posts) => {
   $("#posts").innerHTML = posts
+    .sort((a, b) => b.date.localeCompare(a.date))
     .map(
       (p) =>
-        `<article class="card"><h2>${p["title_" + lang]}</h2><small>${p.date} · ${p.tags[lang].join(t("، ", ", "))}</small><p>${p["excerpt_" + lang]}</p><a class="btn" href="${p["url_" + lang]}">${t("اقرأ المقال", "Read article")}</a></article>`,
+        `<article class="card listing"><img loading="lazy" src="${new URL("assets/previews/" + p.image, root)}" alt=""><div><small>${p.tags[lang].join(" · ")} · ${p[lang + "_minutes"]} ${t("دقيقة للقراءة", "min read")}</small><h2>${p["title_" + lang]}</h2><p>${p["excerpt_" + lang]}</p><div class="actions"><time>${p.date}</time><a href="${p["url_" + lang]}">${t("اقرأ المقال", "Read article")} ${icon("arrow")}</a></div></div></article>`,
     )
     .join("");
 });
@@ -146,23 +160,39 @@ load($("#grid"), "projects", (items) => {
   function open(item) {
     const { title, description } = item[lang];
     const compare = item.comparison;
+    const study = item[lang];
+    const video = /^[a-zA-Z0-9_-]{11}$/.test(item.youtubeId || "")
+      ? `<iframe title="${title}" loading="lazy" allowfullscreen src="https://www.youtube-nocookie.com/embed/${item.youtubeId}"></iframe>`
+      : `<a class="video" href="https://www.youtube.com/@RAGEOMATICS">▷ ${t("شاهد قناة المشاريع على يوتيوب", "Explore projects on YouTube")}</a>`;
+    modal.onclose = () => modal.replaceChildren();
+
     modal.innerHTML = `<article><button class="dismiss" aria-label="${t("إغلاق", "Close")}">${icon("close")}</button>
 ${compare ? comparison(new URL(compare.before, root), new URL(compare.after, root)) : `<img src="${new URL(item.image, root)}" alt="">`}
-<div class="details"><small>${compare ? t("رسم توضيحي لتطوير الشبكة", "Illustrative network upgrade") : t("صورة توضيحية", "Illustrative image")}</small><h2 id="study-title">${title}</h2><p>${description}</p>${item.contextImage ? `<img class="context" loading="lazy" src="${new URL(item.contextImage, root)}" alt="${t("صورة توضيحية", "Illustrative image")}">` : ""}<a class="btn" href="${base}contact.html">${t("اطلب تسعيرة", "Request Quote")}</a></div></article>`;
+<div class="details"><small>${compare ? t("رسم توضيحي لتطوير الشبكة", "Illustrative network upgrade") : t("صورة توضيحية", "Illustrative image")}</small><h2 id="study-title">${title}</h2><h3>${t("التحدي", "Challenge")}</h3><p>${study.challenge}</p><p>${description}</p><h3>${t("الأدوات", "Tools")}</h3><p>${study.tools}</p><h3>${t("مخرجات كمية مقترحة", "Proposed quantitative deliverables")}</h3><p>${study.deliverables}</p>${video}${item.contextImage ? `<img class="context" loading="lazy" src="${new URL(item.contextImage, root)}" alt="${t("صورة توضيحية", "Illustrative image")}">` : ""}<a class="btn" href="${base}contact.html">${t("اطلب تسعيرة", "Request Quote")}</a></div></article>`;
     const slider = modal.querySelector("input");
     if (slider)
       slider.oninput = () => slider.parentElement.style.setProperty("--cut", slider.value + "%");
     modal.showModal();
+    modal.scrollTop = 0;
   }
-  function render(category = "all") {
-    const term = search?.value.trim().toLowerCase() || "";
+  const normalize = (value) =>
+    value
+      .toLowerCase()
+      .replace(/[٠-٩]/g, (digit) => digit.charCodeAt(0) - 1632)
+      .replace(/[\u064B-\u065F]/g, "");
+  const cityCase = items.find((p) => p.slug === "masterplan");
+  const trigger = $(".caseLink");
+  if (trigger && cityCase) {
+    trigger.disabled = false;
+    trigger.onclick = () => open(cityCase);
+  }
+  let category = "all";
+  function render() {
+    const term = normalize(search?.value.trim() || "");
     const shown = items.filter(
       (p) =>
         (category === "all" || category === p.category) &&
-        [p[lang].title, categories[p.category], p[lang].description]
-          .join(" ")
-          .toLowerCase()
-          .includes(term),
+        normalize([p[lang].title, categories[p.category], p[lang].description].join(" ")).includes(term),
     );
     grid.innerHTML =
       shown
@@ -183,7 +213,8 @@ ${compare ? comparison(new URL(compare.before, root), new URL(compare.after, roo
     filters.onclick = (e) => {
       if (!e.target.matches("button")) return;
       for (const b of filters.children) b.setAttribute("aria-pressed", b === e.target);
-      render(e.target.dataset.category);
+      category = e.target.dataset.category;
+      render();
     };
   }
   if (search) search.oninput = () => render();
@@ -192,19 +223,44 @@ ${compare ? comparison(new URL(compare.before, root), new URL(compare.after, roo
 
 if ($("#terrain")) {
   mountTerrain($("#terrain"), t, icon);
+  const views = $(".views");
+  for (const button of views.children) {
+    button.onclick = () => {
+      for (const option of views.children) {
+        const selected = option === button;
+        option.setAttribute("aria-pressed", selected);
+        document.getElementById(option.getAttribute("aria-controls")).hidden = !selected;
+      }
+      avoidControls();
+    };
+  }
   // Keep the floating link clear of the layer switches on narrow screens.
-  const tools = $(".tools"),
-    quick = $(".quick");
+  const quick = $(".quick");
   function avoidControls() {
-    const box = tools.getBoundingClientRect();
-    quick.classList.toggle(
-      "lift",
-      innerWidth < 1400 && box.top < innerHeight - 14 && box.bottom > innerHeight - 78,
-    );
+    const floating = quick.getBoundingClientRect();
+    const covered = [
+      views,
+      $(".tools"),
+      $(".caseLink"),
+      $("#fieldView a"),
+      ...document.querySelectorAll(".impact span,.intro .btn"),
+    ].some((el) => {
+      const rect = el.getBoundingClientRect();
+      return (
+        rect.width > 0 &&
+        rect.left < floating.right &&
+        rect.right > floating.left &&
+        rect.top < floating.bottom &&
+        rect.bottom > floating.top
+      );
+    });
+    quick.classList.toggle("obscures-control", covered);
   }
   avoidControls();
   window.addEventListener("scroll", avoidControls, { passive: true });
   window.addEventListener("resize", avoidControls);
+}
+if ($("#stack")) {
   const stack = [
     ["layers", "آرك جي آي إس برو", "ArcGIS Pro"],
     ["road", "أوتوكاد سيفيل ثري دي", "AutoCAD Civil 3D"],
@@ -232,6 +288,8 @@ if ($("#terrain")) {
         `<a href="${url.startsWith("mailto:") ? url : "https://" + url}">${t(a, e)} ${icon("arrow")}</a>`,
     )
     .join("");
+}
+if ($("#terrain")) {
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const observer = new IntersectionObserver((entries) =>
       entries.forEach(({ target, isIntersecting }) => {

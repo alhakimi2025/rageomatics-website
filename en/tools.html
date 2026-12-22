@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Geomatics Toolkit | RAGEOMATICS</title>
+    <meta
+      name="description"
+      content="Calculate projected parcel areas, bearings, stakeout coordinates, grades and volumes. Import points and export a CSV side table locally."
+    />
+    <link rel="canonical" href="https://www.rageomatics.me/en/tools.html" />
+    <link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/tools.html" />
+    <link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/tools.html" />
+    <link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/tools.html" />
+    <meta property="og:title" content="Geomatics Toolkit | RAGEOMATICS" />
+    <meta
+      property="og:description"
+      content="Calculate projected parcel areas, bearings, stakeout coordinates, grades and volumes. Import points and export a CSV side table locally."
+    />
+    <meta property="og:url" content="https://www.rageomatics.me/en/tools.html" />
+    <meta property="og:image" content="https://www.rageomatics.me/assets/previews/hero-background.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="RAGEOMATICS" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Geomatics Toolkit | RAGEOMATICS" />
+    <meta
+      name="twitter:description"
+      content="Calculate projected parcel areas, bearings, stakeout coordinates, grades and volumes. Import points and export a CSV side table locally."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.rageomatics.me/assets/previews/hero-background.jpg"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://www.rageomatics.me/#business",
+            "name": "RAGEOMATICS",
+            "url": "https://www.rageomatics.me/",
+            "logo": "https://www.rageomatics.me/assets/brand/mark.svg",
+            "image": "https://www.rageomatics.me/assets/previews/hero-background.jpg",
+            "telephone": "+967771305123",
+            "email": "ramzi@rageomatics.me",
+            "address": { "@type": "PostalAddress", "addressLocality": "Marib", "addressCountry": "YE" },
+            "sameAs": [
+              "https://www.facebook.com/rageomatics2026/",
+              "https://www.youtube.com/@RAGEOMATICS"
+            ],
+            "employee": { "@id": "https://www.rageomatics.me/#ramzi" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.rageomatics.me/#ramzi",
+            "name": "Ramzi Al-Hakimi",
+            "jobTitle": "Senior GIS, GeoAI & Civil 3D Engineer",
+            "url": "https://www.rageomatics.me/en/about.html",
+            "worksFor": { "@id": "https://www.rageomatics.me/#business" },
+            "sameAs": [
+              "https://www.upwork.com/freelancers/~01417a81be10f97ca5",
+              "https://www.linkedin.com/in/ramzi-al-hakimi",
+              "https://github.com/alhakimi2025",
+              "https://orcid.org/0009-0000-6784-9373"
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="icon" href="../assets/brand/mark.svg" />
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <script type="module" src="../assets/js/site.js"></script>
+  </head>
+  <body>
+    <main id="content">
+      <section class="hero inner">
+        <div class="container">
+          <p class="eyebrow">Free engineering tools</p>
+          <h1>Geomatics Toolkit</h1>
+          <p class="lead">
+            Calculate parcel areas, bearings and setting-out points, convert coordinates and estimate
+            volumes. Point files stay in your browser.
+          </p>
+        </div>
+      </section>
+      <div class="container collection">
+        <div class="jump">
+          <a href="#tool-parcel">Parcel area &amp; perimeter</a>
+          <a href="#tool-inverse">Distance &amp; azimuth</a>
+          <a href="#tool-stake">Setting-out coordinates</a>
+          <a href="#tool-coordinates">Coordinates</a>
+          <a href="#tool-grade">Road grade</a>
+          <a href="#tool-volume">Volume</a>
+        </div>
+        <section class="card calc" id="tool-parcel">
+          <div class="calcIntro">
+            <i data-icon="parcel"></i>
+            <h2>Parcel area &amp; perimeter</h2>
+            <p>
+              Enter ordered vertices as two comma-separated columns, one point per line. Use one
+              projected metric grid. The polygon closes automatically. This estimate does not establish
+              legal boundaries.
+            </p>
+            <div class="plot"></div>
+            <a class="surveyQuote" href="contact.html?service=disputes">
+              Request field services
+              <i data-icon="arrow"></i>
+            </a>
+          </div>
+          <form id="parcel" class="surveyForm">
+            <div class="fields">
+              <label class="pointFile">
+                Import point file (CSV)
+                <input type="file" accept=".csv,.txt" />
+              </label>
+              <label class="pointFile">
+                Easting, northing in metres
+                <textarea dir="ltr" name="points" required rows="5" maxlength="65536">
+500000,1710000
+500080,1710000
+500080,1710050
+500000,1710050</textarea>
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <div class="actions">
+              <button class="btn" type="button" data-export>Export side table (CSV)</button>
+              <button type="reset">Reset example ↺</button>
+            </div>
+          </form>
+        </section>
+        <section class="card calc" id="tool-inverse">
+          <div class="calcIntro">
+            <i data-icon="survey"></i>
+            <h2>Distance &amp; azimuth</h2>
+            <p>
+              Enter two points on the same metric grid. Azimuth is measured clockwise from grid north in
+              decimal degrees.
+            </p>
+            <a class="surveyQuote" href="contact.html?service=surveying">
+              Request field services
+              <i data-icon="arrow"></i>
+            </a>
+          </div>
+          <form id="inverse" class="surveyForm">
+            <div class="fields">
+              <label>
+                Start easting (m)
+                <input
+                  type="number"
+                  name="e1"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="500000"
+                />
+              </label>
+              <label>
+                Start northing (m)
+                <input
+                  type="number"
+                  name="n1"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="1710000"
+                />
+              </label>
+              <label>
+                End easting (m)
+                <input
+                  type="number"
+                  name="e2"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="500030"
+                />
+              </label>
+              <label>
+                End northing (m)
+                <input
+                  type="number"
+                  name="n2"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="1710040"
+                />
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <div class="actions"><button type="reset">Reset example ↺</button></div>
+          </form>
+        </section>
+        <section class="card calc" id="tool-stake">
+          <div class="calcIntro">
+            <i data-icon="layers"></i>
+            <h2>Setting-out coordinates</h2>
+            <p>
+              Use a known point, decimal azimuth and grid distance. Verify instrument orientation and the
+              ground-to-grid factor before field use.
+            </p>
+            <a class="surveyQuote" href="contact.html?service=setting-out">
+              Request field services
+              <i data-icon="arrow"></i>
+            </a>
+          </div>
+          <form id="stake" class="surveyForm">
+            <div class="fields">
+              <label>
+                Start easting (m)
+                <input
+                  type="number"
+                  name="e1"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="500000"
+                />
+              </label>
+              <label>
+                Start northing (m)
+                <input
+                  type="number"
+                  name="n1"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="1710000"
+                />
+              </label>
+              <label>
+                Grid azimuth (°)
+                <input
+                  type="number"
+                  name="azimuth"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="0"
+                  max="360"
+                  value="90"
+                />
+              </label>
+              <label>
+                Grid distance (m)
+                <input
+                  type="number"
+                  name="distance"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="0.001"
+                  max="100000000"
+                  value="100"
+                />
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <div class="actions"><button type="reset">Reset example ↺</button></div>
+          </form>
+        </section>
+        <section class="card calc" id="tool-coordinates">
+          <div class="calcIntro">
+            <i data-icon="globe"></i>
+            <h2>Coordinate converter</h2>
+            <p>
+              Use decimal degrees from 0° to 84° N. Zone 38N covers 42°–48° E and 39N covers 48°–54° E.
+              <bdi>WGS84 · EPSG:32638 / 32639</bdi>
+            </p>
+          </div>
+          <form class="calculator" id="coordinates">
+            <div class="fields">
+              <label>
+                Conversion
+                <select name="direction">
+                  <option value="forward">WGS84 → UTM</option>
+                  <option value="inverse">UTM → WGS84</option>
+                </select>
+              </label>
+              <label>
+                Zone
+                <select name="zone">
+                  <option value="38">38N</option>
+                  <option value="39">39N</option>
+                </select>
+              </label>
+              <label>
+                Latitude (°)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="lat"
+                  step="any"
+                  min="0"
+                  max="84"
+                  value="15.46783"
+                />
+              </label>
+              <label>
+                Longitude (°)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="lon"
+                  step="any"
+                  min="42"
+                  max="54"
+                  value="45.32944"
+                />
+              </label>
+              <label>
+                Easting (m)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="east"
+                  step="any"
+                  min="-10000000"
+                  max="10000000"
+                  value="500000"
+                />
+              </label>
+              <label>
+                Northing (m)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="north"
+                  step="any"
+                  min="-10000000"
+                  max="10000000"
+                  value="0"
+                />
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <button type="reset">Reset example ↺</button>
+          </form>
+        </section>
+        <section class="card calc" id="tool-grade">
+          <div class="calcIntro">
+            <i data-icon="road"></i>
+            <h2>Road grade & slope</h2>
+            <p>
+              Grade is elevation change divided by horizontal distance × 100. Negative grades descend.
+              The ratio shows the absolute slope.
+            </p>
+          </div>
+          <form class="calculator" id="grade">
+            <div class="fields">
+              <label>
+                Start elevation (m)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="start"
+                  step="any"
+                  min="-10000000"
+                  max="10000000"
+                  value="100"
+                />
+              </label>
+              <label>
+                End elevation (m)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="end"
+                  step="any"
+                  min="-10000000"
+                  max="10000000"
+                  value="105"
+                />
+              </label>
+              <label>
+                Horizontal distance (m)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="run"
+                  step="any"
+                  min="0.001"
+                  max="10000000"
+                  value="100"
+                />
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <button type="reset">Reset example ↺</button>
+          </form>
+        </section>
+        <section class="card calc" id="tool-volume">
+          <div class="calcIntro">
+            <i data-icon="cube"></i>
+            <h2>Box culvert & earthwork volume</h2>
+            <p>
+              Mean width × depth × length × count for constant sections. Clear culvert dimensions give
+              void volume only. Concrete and flow capacity are excluded.
+            </p>
+          </div>
+          <form class="calculator" id="volume">
+            <div class="fields">
+              <label>
+                Section shape
+                <select name="shape">
+                  <option value="rectangle">Rectangular</option>
+                  <option value="trapezoid">Trapezoidal</option>
+                </select>
+              </label>
+              <label>
+                Bottom width (m)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="bottom"
+                  step="any"
+                  min="0.001"
+                  max="10000000"
+                  value="4"
+                />
+              </label>
+              <label>
+                Top width (m)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="top"
+                  step="any"
+                  min="0.001"
+                  max="10000000"
+                  value="6"
+                />
+              </label>
+              <label>
+                Height or depth (m)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="depth"
+                  step="any"
+                  min="0.001"
+                  max="10000000"
+                  value="4"
+                />
+              </label>
+              <label>
+                Length (m)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="length"
+                  step="any"
+                  min="0.001"
+                  max="10000000"
+                  value="20"
+                />
+              </label>
+              <label>
+                Identical sections
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="count"
+                  step="1"
+                  min="1"
+                  max="10000"
+                  value="5"
+                />
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <button type="reset">Reset example ↺</button>
+          </form>
+        </section>
+        <p>Preliminary estimates only. Verify the datum, units and measurements before construction.</p>
+      </div>
+    </main>
+  </body>
+</html>

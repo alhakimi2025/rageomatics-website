@@ -2,7 +2,7 @@
   {
     "title_ar": "لماذا استخدام نظم المعلومات الجغرافية مهم للمشاريع الهندسية؟",
     "title_en": "Why GIS Matters for Engineering Projects",
-    "date": "2026-03-16",
+    "date": "2026-03-12",
     "tags": {
       "ar": ["نظم المعلومات", "اتخاذ القرار"],
       "en": ["GIS", "Decisions"]
@@ -10,7 +10,10 @@
     "excerpt_ar": "كيف تساعد نظم المعلومات الجغرافية في تقليل المخاطر وتحسين القرار؟",
     "excerpt_en": "A quick look at how GIS reduces risk and improves decision-making.",
     "url_ar": "sample-post.html",
-    "url_en": "sample-post.html"
+    "url_en": "sample-post.html",
+    "ar_minutes": 1,
+    "image": "hero-background.jpg",
+    "en_minutes": 1
   },
   {
     "title_ar": "التوأمة الرقمية: كيف ترسم تقنيات المساحة مستقبل البنية التحتية؟",
@@ -23,7 +26,10 @@
     "excerpt_ar": "تُعد التوأمة الرقمية حجر الزاوية في المشاريع السعودية العملاقة مثل نيوم (NEOM)...",
     "excerpt_en": "Digital twins are becoming a cornerstone for mega-projects like NEOM, combining real-time data and AI to optimize infrastructure.",
     "url_ar": "digital-twins.html",
-    "url_en": "digital-twins.html"
+    "url_en": "digital-twins.html",
+    "ar_minutes": 2,
+    "image": "city-alher1.jpg",
+    "en_minutes": 2
   },
   {
     "title_ar": "الذكاء الاصطناعي الجيومكاني: دليلك الشامل لتحويل البيانات المكانية إلى قرارات",
@@ -36,7 +42,10 @@
     "excerpt_ar": "مع توقعات بنمو سوق التحليلات الجيومكانية، تعرف على دور خوارزميات تعلم الآلة...",
     "excerpt_en": "With geospatial analytics growing fast, learn how machine learning automates feature extraction from satellite and drone imagery.",
     "url_ar": "geo-ai.html",
-    "url_en": "geo-ai.html"
+    "url_en": "geo-ai.html",
+    "ar_minutes": 1,
+    "image": "Building_footprints_marib.jpg",
+    "en_minutes": 1
   },
   {
     "title_ar": "التقاط الواقع: لماذا يتفوق المسح بالليزر والدرون على الطرق التقليدية؟",
@@ -49,6 +58,9 @@
     "excerpt_ar": "أصبح التقاط الواقع باستخدام طائرات الدرون وتقنية (LiDAR) هو المعيار الأساسي...",
     "excerpt_en": "Reality capture using drones and LiDAR has become the standard in 2026 projects, delivering high accuracy and speed.",
     "url_ar": "reality-capture.html",
-    "url_en": "reality-capture.html"
+    "url_en": "reality-capture.html",
+    "ar_minutes": 1,
+    "image": "gps15.jpg",
+    "en_minutes": 1
   }
 ]

@@ -5,12 +5,19 @@
     "image": "assets/previews/Building_footprints_marib.jpg",
     "en": {
       "title": "Urban Road & Building Digitization",
-      "description": "Trace streets and building footprints on georeferenced imagery. Separate road centerlines from building polygons so planners can inspect access to each block."
+      "description": "Trace streets and building footprints on georeferenced imagery. Separate road centerlines from building polygons so planners can inspect access to each block.",
+      "challenge": "Separate building outlines from tightly spaced street corridors.",
+      "tools": "ArcGIS Pro, GeoAI",
+      "deliverables": "2 feature layers with road lengths in metres and footprint areas in m²."
     },
     "ar": {
       "title": "رقمنة الطرق والمباني الحضرية",
-      "description": "تتبّع الشوارع وبصمات المباني على صور مصححة جغرافيًا، وفصل محاور الطرق عن مضلعات المباني لدراسة وصول الطرق إلى كل مربع سكني."
-    }
+      "description": "تتبّع الشوارع وبصمات المباني على صور مصححة جغرافيًا، وفصل محاور الطرق عن مضلعات المباني لدراسة وصول الطرق إلى كل مربع سكني.",
+      "challenge": "تمييز حدود المباني ومحاور الشوارع المتلاصقة.",
+      "tools": "آرك جي آي إس برو والتحليل الجيومكاني",
+      "deliverables": "طبقتان للطرق والمباني مع أطوال الشوارع بالمتر ومساحات المباني بالمتر المربع."
+    },
+    "youtubeId": null
   },
   {
     "slug": "masterplan",
@@ -18,12 +25,19 @@
     "image": "assets/previews/city-alher2.jpg",
     "en": {
       "title": "3D Residential City Masterplan",
-      "description": "Bring residential blocks, street corridors and public space into one 3D model to review building distribution and neighborhood connections."
+      "description": "Bring residential blocks, street corridors and public space into one 3D model to review building distribution and neighborhood connections.",
+      "challenge": "Check neighborhood access and building scale before construction.",
+      "tools": "InfraWorks, Revit",
+      "deliverables": "1 city model and a schedule of block areas and coverage percentages."
     },
     "ar": {
       "title": "المخطط العام ثلاثي الأبعاد لمدينة سكنية",
-      "description": "دمج الكتل السكنية وممرات الشوارع والفراغات العامة في نموذج ثلاثي الأبعاد لمراجعة توزيع المباني وترابط الأحياء."
-    }
+      "description": "دمج الكتل السكنية وممرات الشوارع والفراغات العامة في نموذج ثلاثي الأبعاد لمراجعة توزيع المباني وترابط الأحياء.",
+      "challenge": "فحص علاقة الكتل السكنية بممرات الحركة قبل التنفيذ.",
+      "tools": "إنفراوركس وريفيت",
+      "deliverables": "نموذج واحد للمدينة وجدول بمساحات الكتل ونسب التغطية."
+    },
+    "youtubeId": null
   },
   {
     "slug": "upgrading",
@@ -31,16 +45,23 @@
     "image": "assets/previews/st35-2017b.jpg",
     "en": {
       "title": "Urban Road Network Upgrading",
-      "description": "Compare existing streets with proposed connections. Review junction spacing and transitions between upgraded roads and the surrounding network."
+      "description": "Compare existing streets with proposed connections. Review junction spacing and transitions between upgraded roads and the surrounding network.",
+      "challenge": "Connect new links while retaining access to existing neighborhoods.",
+      "tools": "Civil 3D, ArcGIS Pro",
+      "deliverables": "2 network plans with comparative road lengths and junction counts."
     },
     "ar": {
       "title": "تطوير شبكة الطرق الحضرية",
-      "description": "مقارنة الشوارع القائمة بالوصلات المقترحة ومراجعة المسافات بين التقاطعات وانتقال الحركة إلى شبكة الطرق المحيطة."
+      "description": "مقارنة الشوارع القائمة بالوصلات المقترحة ومراجعة المسافات بين التقاطعات وانتقال الحركة إلى شبكة الطرق المحيطة.",
+      "challenge": "ربط الشوارع القائمة بالوصلات الجديدة دون قطع الوصول إلى الأحياء.",
+      "tools": "سيفيل ثري دي وآرك جي آي إس برو",
+      "deliverables": "مخططان للوضع الحالي والمقترح ومقارنة أطوال الشبكة وعدد التقاطعات."
     },
     "comparison": {
       "before": "assets/road-before.svg",
       "after": "assets/road-after.svg"
-    }
+    },
+    "youtubeId": null
   },
   {
     "slug": "cadastre",
@@ -48,12 +69,19 @@
     "image": "assets/previews/gps15.jpg",
     "en": {
       "title": "Geometric Road Design & Cadastral Mapping",
-      "description": "Overlay the proposed right-of-way on surveyed parcel boundaries. Map intersections with private land for review before setting out the route."
+      "description": "Overlay the proposed right-of-way on surveyed parcel boundaries. Map intersections with private land for review before setting out the route.",
+      "challenge": "Locate right-of-way overlaps with surveyed parcels.",
+      "tools": "Leica GS18 GNSS, Civil 3D",
+      "deliverables": "1 overlay map and affected area in m² per parcel."
     },
     "ar": {
       "title": "التصميم الهندسي للطرق والخرائط العقارية",
-      "description": "إسقاط حرم الطريق المقترح على حدود القطع المرفوعة ميدانيًا وتحديد مواضع التداخل مع الملكيات قبل توقيع المسار."
-    }
+      "description": "إسقاط حرم الطريق المقترح على حدود القطع المرفوعة ميدانيًا وتحديد مواضع التداخل مع الملكيات قبل توقيع المسار.",
+      "challenge": "تحديد أثر حرم الطريق على حدود الملكيات.",
+      "tools": "لايكا جي إس 18 وسيفيل ثري دي",
+      "deliverables": "خريطة تداخل واحدة وجدول المساحة المتأثرة بالمتر المربع لكل قطعة."
+    },
+    "youtubeId": null
   },
   {
     "slug": "sections",
@@ -61,12 +89,19 @@
     "image": "assets/previews/st35-2017.jpg",
     "en": {
       "title": "Civil 3D Alignment, Profile & Cross-Sections",
-      "description": "Build a corridor from the horizontal alignment and profile. Sample cross-sections along the route to compare design levels against the surveyed ground."
+      "description": "Build a corridor from the horizontal alignment and profile. Sample cross-sections along the route to compare design levels against the surveyed ground.",
+      "challenge": "Reconcile surveyed ground levels with the proposed vertical profile.",
+      "tools": "AutoCAD Civil 3D",
+      "deliverables": "3 drawing sets for plan, profile and sections, with cut and fill in m³."
     },
     "ar": {
       "title": "المحور والقطاع الطولي والمقاطع العرضية بسيفيل ثري دي",
-      "description": "بناء نموذج الطريق من المحور الأفقي والقطاع الطولي واستخراج مقاطع عرضية لمقارنة مناسيب التصميم بسطح الأرض المرفوع."
-    }
+      "description": "بناء نموذج الطريق من المحور الأفقي والقطاع الطولي واستخراج مقاطع عرضية لمقارنة مناسيب التصميم بسطح الأرض المرفوع.",
+      "challenge": "تقييم فرق الارتفاع بين سطح الأرض ومنسوب التصميم.",
+      "tools": "سيفيل ثري دي",
+      "deliverables": "ثلاث مجموعات رسومات للمحور والقطاع الطولي والمقاطع العرضية مع كميات الحفر والردم بالمتر المكعب."
+    },
+    "youtubeId": null
   },
   {
     "slug": "change",
@@ -74,12 +109,19 @@
     "image": "assets/previews/hero-background.jpg",
     "en": {
       "title": "Historical Imagery Change Analysis",
-      "description": "Register imagery from different dates to a common reference. Compare building extents and road coverage to distinguish urban growth from image offsets."
+      "description": "Register imagery from different dates to a common reference. Compare building extents and road coverage to distinguish urban growth from image offsets.",
+      "challenge": "Distinguish image registration error from actual development.",
+      "tools": "ArcGIS Pro, Python",
+      "deliverables": "A 2-date change map with area differences in hectares and percentage growth."
     },
     "ar": {
       "title": "تحليل التغير بالصور التاريخية",
-      "description": "توحيد المرجع المكاني لصور من تواريخ مختلفة ومقارنة امتداد المباني والطرق لتمييز النمو العمراني عن إزاحة الصور."
-    }
+      "description": "توحيد المرجع المكاني لصور من تواريخ مختلفة ومقارنة امتداد المباني والطرق لتمييز النمو العمراني عن إزاحة الصور.",
+      "challenge": "فصل أثر اختلاف محاذاة الصور عن التغير الفعلي.",
+      "tools": "آرك جي آي إس برو وبايثون",
+      "deliverables": "خريطة تغير لفترتين مع المساحة المتغيرة بالهكتار ونسبة النمو."
+    },
+    "youtubeId": null
   },
   {
     "slug": "culvert",
@@ -87,13 +129,20 @@
     "image": "assets/previews/culvert.svg",
     "en": {
       "title": "Wadi Drainage & 5 × (4 × 4 m) Box Culvert Hydrologic Design",
-      "description": "Delineate the upstream catchment and trace runoff to the road crossing. Evaluate peak flow for a five-cell box culvert with 4 × 4 m openings."
+      "description": "Delineate the upstream catchment and trace runoff to the road crossing. Evaluate peak flow for a five-cell box culvert with 4 × 4 m openings.",
+      "challenge": "Assess runoff at the wadi crossing.",
+      "tools": "ArcGIS Pro terrain analysis, Civil 3D",
+      "deliverables": "5 openings × 4 × 4 m give 80 m² of gross opening area. Peak flow requires a separate calculation."
     },
     "ar": {
       "title": "تصريف الوادي والتصميم الهيدرولوجي لعبّارة من خمس فتحات (٤ × ٤ م)",
-      "description": "تحديد حوض التصريف وتتبع الجريان إلى نقطة تقاطع الوادي مع الطريق ودراسة ذروة التدفق لعبّارة صندوقية بخمس فتحات أبعاد كل منها ٤ × ٤ م."
+      "description": "تحديد حوض التصريف وتتبع الجريان إلى نقطة تقاطع الوادي مع الطريق ودراسة ذروة التدفق لعبّارة صندوقية بخمس فتحات أبعاد كل منها ٤ × ٤ م.",
+      "challenge": "تقييم مرور مياه الوادي عند تقاطع الطريق.",
+      "tools": "تحليل التضاريس بآرك جي آي إس برو وسيفيل ثري دي",
+      "deliverables": "٥ فتحات × ٤ × ٤ م تعطي مساحة فتحات هندسية إجمالية ٨٠ م². يُحسب تصريف الذروة بشكل منفصل."
     },
-    "contextImage": "assets/previews/Leveling-and-sloping-works.jpg"
+    "contextImage": "assets/previews/Leveling-and-sloping-works.jpg",
+    "youtubeId": null
   },
   {
     "slug": "ramps",
@@ -101,12 +150,19 @@
     "image": "assets/previews/ramps.svg",
     "en": {
       "title": "Multi-Level Ramp Swept-Path Simulation",
-      "description": "Simulate vehicle turns between ramp levels. Compare wheel tracks and body overhang with curbs and barriers to identify clearance conflicts."
+      "description": "Simulate vehicle turns between ramp levels. Compare wheel tracks and body overhang with curbs and barriers to identify clearance conflicts.",
+      "challenge": "Identify body overhang conflicts along ramp turns.",
+      "tools": "Vehicle Tracking, Civil 3D",
+      "deliverables": "2 traces for wheel tracks and the body envelope, with minimum clearance in metres per turn."
     },
     "ar": {
       "title": "محاكاة حركة المركبات على منحدرات متعددة المستويات",
-      "description": "محاكاة انعطاف المركبات بين مستويات المنحدر ومقارنة مسار العجلات وبروز هيكل المركبة مع الأرصفة والحواجز لتحديد مواضع التعارض."
+      "description": "محاكاة انعطاف المركبات بين مستويات المنحدر ومقارنة مسار العجلات وبروز هيكل المركبة مع الأرصفة والحواجز لتحديد مواضع التعارض.",
+      "challenge": "التأكد من خلو المنعطفات من تعارضات جسم المركبة مع الحواجز.",
+      "tools": "محاكاة حركة المركبات وسيفيل ثري دي",
+      "deliverables": "مساران للعجلات والغلاف الخارجي مع قياس أدنى خلوص بالمتر عند كل منعطف."
     },
-    "contextImage": "assets/previews/city-alher1.jpg"
+    "contextImage": "assets/previews/city-alher1.jpg",
+    "youtubeId": null
   }
 ]

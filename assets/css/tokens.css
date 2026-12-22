@@ -40,7 +40,7 @@
   --muted: #94a3b8;
   --display: "Space Grotesk", sans-serif;
   --body: Inter, sans-serif;
-  --radius: 16px;
+  --radius: 11px;
 }
 :root:lang(ar) {
   --display: Cairo, "Space Grotesk", sans-serif;
