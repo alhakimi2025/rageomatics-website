@@ -1,41 +1,183 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Arabic -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.rageomatics.me/</loc>
-  </url>
-  <url>
-    <loc>https://www.rageomatics.me/about.html</loc>
-  </url>
-  <url>
-    <loc>https://www.rageomatics.me/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/"/>
   </url>
   <url>
     <loc>https://www.rageomatics.me/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/projects/"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/about.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/contact.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/tools.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/tools.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/tools.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/tools.html"/>
   </url>
   <url>
     <loc>https://www.rageomatics.me/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/"/>
   </url>
   <url>
     <loc>https://www.rageomatics.me/blog/sample-post.html</loc>
-  </url>
-
-  <!-- English -->
-  <url>
-    <loc>https://www.rageomatics.me/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/sample-post.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/sample-post.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/sample-post.html"/>
   </url>
   <url>
-    <loc>https://www.rageomatics.me/en/contact.html</loc>
+    <loc>https://www.rageomatics.me/blog/digital-twins.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/digital-twins.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/digital-twins.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/digital-twins.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/blog/geo-ai.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/geo-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/geo-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/geo-ai.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/blog/reality-capture.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/reality-capture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/reality-capture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/reality-capture.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/store/civil3d-road-template.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/store/civil3d-road-template.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/store/civil3d-road-template.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/store/civil3d-road-template.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/store/arcgis-map-template.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/store/arcgis-map-template.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/store/arcgis-map-template.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/store/arcgis-map-template.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/store/infraworks-scene-starter.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/store/infraworks-scene-starter.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/store/infraworks-scene-starter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/store/infraworks-scene-starter.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/store/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/store/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/store/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/store/"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/store/payment.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/store/payment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/store/payment.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/store/payment.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/"/>
   </url>
   <url>
     <loc>https://www.rageomatics.me/en/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/projects/"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/about.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/contact.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/tools.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/tools.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/tools.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/tools.html"/>
   </url>
   <url>
     <loc>https://www.rageomatics.me/en/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/"/>
   </url>
   <url>
     <loc>https://www.rageomatics.me/en/blog/sample-post.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/sample-post.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/sample-post.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/sample-post.html"/>
   </url>
-
+  <url>
+    <loc>https://www.rageomatics.me/en/blog/digital-twins.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/digital-twins.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/digital-twins.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/digital-twins.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/blog/geo-ai.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/geo-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/geo-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/geo-ai.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/blog/reality-capture.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/reality-capture.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/reality-capture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/reality-capture.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/store/civil3d-road-template.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/store/civil3d-road-template.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/store/civil3d-road-template.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/store/civil3d-road-template.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/store/arcgis-map-template.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/store/arcgis-map-template.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/store/arcgis-map-template.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/store/arcgis-map-template.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/store/infraworks-scene-starter.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/store/infraworks-scene-starter.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/store/infraworks-scene-starter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/store/infraworks-scene-starter.html"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/store/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/store/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/store/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/store/"/>
+  </url>
+  <url>
+    <loc>https://www.rageomatics.me/en/store/payment.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/store/payment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/store/payment.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/store/payment.html"/>
+  </url>
 </urlset>

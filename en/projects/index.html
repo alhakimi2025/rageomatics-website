@@ -1,99 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" dir="ltr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects | RAGEOMATICS</title>
-  <meta name="description" content="Explore RAGEOMATICS projects across road design, GIS, surveying and hydrology." />
-
-  <link rel="canonical" href="https://www.rageomatics.me/en/projects/" />
-  <link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/projects/" />
-  <link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/projects/" />
-
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/site.css" />
-</head>
-<body>
-  <a class="skip-link" href="#content">Skip to content</a>
-
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="../../index.html">
-        <img src="../../images/logo.png" alt="RAGEOMATICS Logo" onerror="this.src='https://placehold.co/88x44/f59e0b/ffffff?text=RA'">
-        <span>RAGEOMATICS</span>
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="../../index.html">Home</a>
-        <a href="../about.html">About</a>
-        <a href="../blog/index.html">Blog</a>
-        <a href="../contact.html">Contact</a>
-        <a class="btn" href="https://wa.me/967771305123" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="../../projects/index.html">AR</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="content">
-    <section class="hero">
-      <div class="container">
-        <h1>Projects</h1>
-        <p>Data-driven list from <code>data/projects.json</code>.</p>
-      </div>
-    </section>
-
-    <section class="container" style="padding:24px 0;">
-      <div class="card" style="margin-bottom:16px;">
-        <label style="font-weight:900;">Search</label>
-        <input id="q" type="search" placeholder="Search by title or category..." style="width:100%; padding:12px; border:1px solid #e5e7eb; border-radius:12px; margin-top:8px;">
-      </div>
-
-      <div id="grid" class="card-grid"></div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container" style="text-align:center;">
-      <div style="font-weight:900;">RAGEOMATICS</div>
-      <p class="small">© <span data-year></span> RAGEOMATICS. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="../../assets/js/site.js" defer></script>
-  <script defer>
-    (async function(){
-      const grid = document.getElementById('grid');
-      const q = document.getElementById('q');
-
-      let items = [];
-      try{
-        const res = await fetch('../../data/projects.json', { cache: 'no-store' });
-        items = await res.json();
-      }catch(e){
-        grid.innerHTML = '<div class="card">Failed to load projects.</div>';
-        return;
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Engineering portfolio | RAGEOMATICS</title>
+    <meta
+      name="description"
+      content="Explore the challenges, tools and deliverables behind eight road, surveying and geospatial case studies."
+    />
+    <link rel="canonical" href="https://www.rageomatics.me/en/projects/" />
+    <link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/projects/" />
+    <link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/projects/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/projects/" />
+    <meta property="og:title" content="Engineering portfolio | RAGEOMATICS" />
+    <meta
+      property="og:description"
+      content="Explore the challenges, tools and deliverables behind eight road, surveying and geospatial case studies."
+    />
+    <meta property="og:url" content="https://www.rageomatics.me/en/projects/" />
+    <meta property="og:image" content="https://www.rageomatics.me/assets/previews/city-alher2.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="RAGEOMATICS" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Engineering portfolio | RAGEOMATICS" />
+    <meta
+      name="twitter:description"
+      content="Explore the challenges, tools and deliverables behind eight road, surveying and geospatial case studies."
+    />
+    <meta name="twitter:image" content="https://www.rageomatics.me/assets/previews/city-alher2.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://www.rageomatics.me/#business",
+            "name": "RAGEOMATICS",
+            "url": "https://www.rageomatics.me/",
+            "logo": "https://www.rageomatics.me/assets/brand/mark.svg",
+            "image": "https://www.rageomatics.me/assets/previews/hero-background.jpg",
+            "telephone": "+967771305123",
+            "email": "ramzi@rageomatics.me",
+            "address": { "@type": "PostalAddress", "addressLocality": "Marib", "addressCountry": "YE" },
+            "sameAs": [
+              "https://www.facebook.com/rageomatics2026/",
+              "https://www.youtube.com/@RAGEOMATICS"
+            ],
+            "employee": { "@id": "https://www.rageomatics.me/#ramzi" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.rageomatics.me/#ramzi",
+            "name": "Ramzi Al-Hakimi",
+            "jobTitle": "Senior GIS, GeoAI & Civil 3D Engineer",
+            "url": "https://www.rageomatics.me/en/about.html",
+            "worksFor": { "@id": "https://www.rageomatics.me/#business" },
+            "sameAs": [
+              "https://www.upwork.com/freelancers/~01417a81be10f97ca5",
+              "https://www.linkedin.com/in/ramzi-al-hakimi",
+              "https://github.com/alhakimi2025",
+              "https://orcid.org/0009-0000-6784-9373"
+            ]
+          }
+        ]
       }
-
-      function render(){
-        const term = (q.value || '').trim().toLowerCase();
-        const filtered = items.filter(p => {
-          const hay = (p.title_en + ' ' + p.category + ' ' + p.location_en).toLowerCase();
-          return hay.includes(term);
-        });
-
-        grid.innerHTML = filtered.map(p => `
-          <article class="card span-6">
-            <img src="${p.image.replace('../','../../')}" alt="${p.title_en}" style="width:100%; height:220px; object-fit:cover; border-radius:14px; border:1px solid #eef2f7;"
-              onerror="this.src='https://placehold.co/900x500/eee/999?text=Project';">
-            <h2 style="margin:14px 0 6px; font-size:20px;">${p.title_en}</h2>
-            <div class="muted">${p.category} • ${p.year} • ${p.location_en}</div>
-            <p class="muted" style="margin-top:10px;">${p.excerpt_en}</p>
-          </article>
-        `).join('') || '<div class="card">No results.</div>';
-      }
-
-      q.addEventListener('input', render);
-      render();
-    })();
-  </script>
-</body>
+    </script>
+    <link rel="icon" href="../../assets/brand/mark.svg" />
+    <link rel="stylesheet" href="../../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../../assets/css/main.css" />
+    <script type="module" src="../../assets/js/site.js"></script>
+  </head>
+  <body>
+    <main id="content">
+      <section class="hero inner">
+        <div class="container">
+          <p class="eyebrow">Case studies</p>
+          <h1>Engineering portfolio</h1>
+          <p class="lead">
+            Explore the challenges, tools and deliverables behind eight road, surveying and geospatial
+            case studies.
+          </p>
+        </div>
+      </section>
+      <section class="container collection">
+        <label class="search">
+          Search projects
+          <input id="q" type="search" placeholder="Project title or discipline" />
+        </label>
+        <div id="filters"></div>
+        <div class="card-grid" id="grid"></div>
+      </section>
+      <section class="band">
+        <div class="container block">
+          <p class="eyebrow">Handover</p>
+          <h2>What Clients Receive</h2>
+          <div class="strip">
+            <div>
+              <i data-icon="road"></i>
+              <strong>Civil 3D drawings</strong>
+              <bdi dir="ltr">DWG / PDF</bdi>
+            </div>
+            <div>
+              <i data-icon="layers"></i>
+              <strong>ArcGIS Geodatabase</strong>
+              <bdi dir="ltr">.gdb</bdi>
+            </div>
+            <div>
+              <i data-icon="water"></i>
+              <strong>Hydrology reports</strong>
+              <bdi dir="ltr">PDF</bdi>
+            </div>
+            <div>
+              <i data-icon="cube"></i>
+              <strong>3D models</strong>
+              <bdi dir="ltr">3D</bdi>
+            </div>
+          </div>
+          <p>Each quotation specifies the agreed file formats and drawing scales.</p>
+          <a class="btn" href="../contact.html">Request a quote</a>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>

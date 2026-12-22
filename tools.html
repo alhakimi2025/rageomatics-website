@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>أدوات المساحة والهندسة | RAGEOMATICS</title>
+    <meta
+      name="description"
+      content="احسب مساحة الأرض والسمت وإحداثيات التوقيع والميول والحجوم، واستورد النقاط وصدّر جدول الأضلاع محليًا."
+    />
+    <link rel="canonical" href="https://www.rageomatics.me/tools.html" />
+    <link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/tools.html" />
+    <link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/tools.html" />
+    <link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/tools.html" />
+    <meta property="og:title" content="أدوات المساحة والهندسة | RAGEOMATICS" />
+    <meta
+      property="og:description"
+      content="احسب مساحة الأرض والسمت وإحداثيات التوقيع والميول والحجوم، واستورد النقاط وصدّر جدول الأضلاع محليًا."
+    />
+    <meta property="og:url" content="https://www.rageomatics.me/tools.html" />
+    <meta property="og:image" content="https://www.rageomatics.me/assets/previews/hero-background.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_YE" />
+    <meta property="og:site_name" content="RAGEOMATICS" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="أدوات المساحة والهندسة | RAGEOMATICS" />
+    <meta
+      name="twitter:description"
+      content="احسب مساحة الأرض والسمت وإحداثيات التوقيع والميول والحجوم، واستورد النقاط وصدّر جدول الأضلاع محليًا."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.rageomatics.me/assets/previews/hero-background.jpg"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://www.rageomatics.me/#business",
+            "name": "RAGEOMATICS",
+            "url": "https://www.rageomatics.me/",
+            "logo": "https://www.rageomatics.me/assets/brand/mark.svg",
+            "image": "https://www.rageomatics.me/assets/previews/hero-background.jpg",
+            "telephone": "+967771305123",
+            "email": "ramzi@rageomatics.me",
+            "address": { "@type": "PostalAddress", "addressLocality": "مأرب", "addressCountry": "YE" },
+            "sameAs": [
+              "https://www.facebook.com/rageomatics2026/",
+              "https://www.youtube.com/@RAGEOMATICS"
+            ],
+            "employee": { "@id": "https://www.rageomatics.me/#ramzi" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.rageomatics.me/#ramzi",
+            "name": "رمزي الحكيمي",
+            "jobTitle": "مهندس أول في نظم المعلومات الجغرافية والذكاء الجيومكاني وتصميم الطرق",
+            "url": "https://www.rageomatics.me/about.html",
+            "worksFor": { "@id": "https://www.rageomatics.me/#business" },
+            "sameAs": [
+              "https://www.upwork.com/freelancers/~01417a81be10f97ca5",
+              "https://www.linkedin.com/in/ramzi-al-hakimi",
+              "https://github.com/alhakimi2025",
+              "https://orcid.org/0009-0000-6784-9373"
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="icon" href="assets/brand/mark.svg" />
+    <link rel="stylesheet" href="assets/css/tokens.css" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <script type="module" src="assets/js/site.js"></script>
+  </head>
+  <body>
+    <main id="content">
+      <section class="hero inner">
+        <div class="container">
+          <p class="eyebrow">أدوات مجانية</p>
+          <h1>أدوات المساحة والهندسة</h1>
+          <p class="lead">
+            احسب المساحات والسموت ونقاط التوقيع وحوّل الإحداثيات. تُعالج ملفات النقاط محليًا داخل متصفحك.
+          </p>
+        </div>
+      </section>
+      <div class="container collection">
+        <div class="jump">
+          <a href="#tool-parcel">مساحة الأرض ومحيطها</a>
+          <a href="#tool-inverse">المسافة والسمت</a>
+          <a href="#tool-stake">حساب نقطة التوقيع</a>
+          <a href="#tool-coordinates">الإحداثيات</a>
+          <a href="#tool-grade">ميل الطريق</a>
+          <a href="#tool-volume">الحجم</a>
+        </div>
+        <section class="card calc" id="tool-parcel">
+          <div class="calcIntro">
+            <i data-icon="parcel"></i>
+            <h2>مساحة الأرض ومحيطها</h2>
+            <p>
+              أدخل رؤوس الأرض بالترتيب، نقطة في كل سطر وعمودين يفصل بينهما فاصلة. استخدم إحداثيات مسقطة
+              بالمتر في نطاق واحد. يغلق الرسم تلقائيًا. الحساب أولي ولا يثبت الملكية.
+            </p>
+            <div class="plot"></div>
+            <a class="surveyQuote" href="contact.html?service=disputes">
+              اطلب خدمة ميدانية
+              <i data-icon="arrow"></i>
+            </a>
+          </div>
+          <form id="parcel" class="surveyForm">
+            <div class="fields">
+              <label class="pointFile">
+                استيراد ملف نقاط (CSV)
+                <input type="file" accept=".csv,.txt" />
+              </label>
+              <label class="pointFile">
+                الشرقيات ثم الشماليات بالمتر
+                <textarea dir="ltr" name="points" required rows="5" maxlength="65536">
+500000,1710000
+500080,1710000
+500080,1710050
+500000,1710050</textarea>
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <div class="actions">
+              <button class="btn" type="button" data-export>تصدير جدول الأضلاع (CSV)</button>
+              <button type="reset">استعادة المثال ↺</button>
+            </div>
+          </form>
+        </section>
+        <section class="card calc" id="tool-inverse">
+          <div class="calcIntro">
+            <i data-icon="survey"></i>
+            <h2>المسافة والسمت</h2>
+            <p>
+              أدخل نقطتين على الشبكة المترية نفسها. يقاس السمت بالدرجات مع عقارب الساعة من شمال الشبكة.
+            </p>
+            <a class="surveyQuote" href="contact.html?service=surveying">
+              اطلب خدمة ميدانية
+              <i data-icon="arrow"></i>
+            </a>
+          </div>
+          <form id="inverse" class="surveyForm">
+            <div class="fields">
+              <label>
+                شرقيات البداية (م)
+                <input
+                  type="number"
+                  name="e1"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="500000"
+                />
+              </label>
+              <label>
+                شماليات البداية (م)
+                <input
+                  type="number"
+                  name="n1"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="1710000"
+                />
+              </label>
+              <label>
+                شرقيات النهاية (م)
+                <input
+                  type="number"
+                  name="e2"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="500030"
+                />
+              </label>
+              <label>
+                شماليات النهاية (م)
+                <input
+                  type="number"
+                  name="n2"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="1710040"
+                />
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <div class="actions"><button type="reset">استعادة المثال ↺</button></div>
+          </form>
+        </section>
+        <section class="card calc" id="tool-stake">
+          <div class="calcIntro">
+            <i data-icon="layers"></i>
+            <h2>حساب نقطة التوقيع</h2>
+            <p>
+              احسب إحداثيات الهدف من نقطة معلومة وسمت عشري ومسافة على الشبكة. راجع اتجاه الجهاز ومعامل
+              التحويل بين الأرض والشبكة قبل التنفيذ.
+            </p>
+            <a class="surveyQuote" href="contact.html?service=setting-out">
+              اطلب خدمة ميدانية
+              <i data-icon="arrow"></i>
+            </a>
+          </div>
+          <form id="stake" class="surveyForm">
+            <div class="fields">
+              <label>
+                شرقيات البداية (م)
+                <input
+                  type="number"
+                  name="e1"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="500000"
+                />
+              </label>
+              <label>
+                شماليات البداية (م)
+                <input
+                  type="number"
+                  name="n1"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="-100000000"
+                  max="100000000"
+                  value="1710000"
+                />
+              </label>
+              <label>
+                السمت الشبكي (°)
+                <input
+                  type="number"
+                  name="azimuth"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="0"
+                  max="360"
+                  value="90"
+                />
+              </label>
+              <label>
+                المسافة الشبكية (م)
+                <input
+                  type="number"
+                  name="distance"
+                  required
+                  step="any"
+                  dir="ltr"
+                  min="0.001"
+                  max="100000000"
+                  value="100"
+                />
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <div class="actions"><button type="reset">استعادة المثال ↺</button></div>
+          </form>
+        </section>
+        <section class="card calc" id="tool-coordinates">
+          <div class="calcIntro">
+            <i data-icon="globe"></i>
+            <h2>تحويل الإحداثيات</h2>
+            <p>
+              أدخل الدرجات العشرية ضمن خطوط العرض من ٠ إلى ٨٤ شمالًا. النطاق ٣٨ بين ٤٢ و٤٨ شرقًا، والنطاق
+              ٣٩ بين ٤٨ و٥٤ شرقًا.
+              <bdi>WGS84 · EPSG:32638 / 32639</bdi>
+            </p>
+          </div>
+          <form class="calculator" id="coordinates">
+            <div class="fields">
+              <label>
+                التحويل
+                <select name="direction">
+                  <option value="forward">جغرافي إلى مسقط</option>
+                  <option value="inverse">مسقط إلى جغرافي</option>
+                </select>
+              </label>
+              <label>
+                النطاق
+                <select name="zone">
+                  <option value="38">٣٨ شمالًا</option>
+                  <option value="39">٣٩ شمالًا</option>
+                </select>
+              </label>
+              <label>
+                خط العرض (°)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="lat"
+                  step="any"
+                  min="0"
+                  max="84"
+                  value="15.46783"
+                />
+              </label>
+              <label>
+                خط الطول (°)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="lon"
+                  step="any"
+                  min="42"
+                  max="54"
+                  value="45.32944"
+                />
+              </label>
+              <label>
+                الشرقيات (م)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="east"
+                  step="any"
+                  min="-10000000"
+                  max="10000000"
+                  value="500000"
+                />
+              </label>
+              <label>
+                الشماليات (م)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="north"
+                  step="any"
+                  min="-10000000"
+                  max="10000000"
+                  value="0"
+                />
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <button type="reset">استعادة المثال ↺</button>
+          </form>
+        </section>
+        <section class="card calc" id="tool-grade">
+          <div class="calcIntro">
+            <i data-icon="road"></i>
+            <h2>ميل الطريق والمسافة</h2>
+            <p>
+              الميل هو فرق المنسوب مقسومًا على المسافة الأفقية × ١٠٠. تشير الإشارة السالبة إلى النزول.
+              النسبة تعبّر عن مقدار الميل.
+            </p>
+          </div>
+          <form class="calculator" id="grade">
+            <div class="fields">
+              <label>
+                منسوب البداية (م)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="start"
+                  step="any"
+                  min="-10000000"
+                  max="10000000"
+                  value="100"
+                />
+              </label>
+              <label>
+                منسوب النهاية (م)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="end"
+                  step="any"
+                  min="-10000000"
+                  max="10000000"
+                  value="105"
+                />
+              </label>
+              <label>
+                المسافة الأفقية (م)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="run"
+                  step="any"
+                  min="0.001"
+                  max="10000000"
+                  value="100"
+                />
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <button type="reset">استعادة المثال ↺</button>
+          </form>
+        </section>
+        <section class="card calc" id="tool-volume">
+          <div class="calcIntro">
+            <i data-icon="cube"></i>
+            <h2>حجم العبّارات والأعمال الترابية</h2>
+            <p>
+              متوسط العرضين × الارتفاع × الطول × العدد لمقاطع ثابتة. بأبعاد الفتحة تحسب حجم الفراغ فقط،
+              ولا تشمل الخرسانة أو سعة التصريف.
+            </p>
+          </div>
+          <form class="calculator" id="volume">
+            <div class="fields">
+              <label>
+                شكل المقطع
+                <select name="shape">
+                  <option value="rectangle">مستطيل</option>
+                  <option value="trapezoid">شبه منحرف</option>
+                </select>
+              </label>
+              <label>
+                عرض القاعدة (م)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="bottom"
+                  step="any"
+                  min="0.001"
+                  max="10000000"
+                  value="4"
+                />
+              </label>
+              <label>
+                العرض العلوي (م)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="top"
+                  step="any"
+                  min="0.001"
+                  max="10000000"
+                  value="6"
+                />
+              </label>
+              <label>
+                الارتفاع أو العمق (م)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="depth"
+                  step="any"
+                  min="0.001"
+                  max="10000000"
+                  value="4"
+                />
+              </label>
+              <label>
+                الطول (م)
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="length"
+                  step="any"
+                  min="0.001"
+                  max="10000000"
+                  value="20"
+                />
+              </label>
+              <label>
+                عدد المقاطع المتطابقة
+                <input
+                  type="number"
+                  dir="ltr"
+                  required
+                  name="count"
+                  step="1"
+                  min="1"
+                  max="10000"
+                  value="5"
+                />
+              </label>
+            </div>
+            <div class="results" aria-live="polite"></div>
+            <button type="reset">استعادة المثال ↺</button>
+          </form>
+        </section>
+        <p>النتائج تقديرية. راجع المرجع المساحي والوحدات والقياسات قبل اعتمادها للتنفيذ.</p>
+      </div>
+    </main>
+  </body>
+</html>

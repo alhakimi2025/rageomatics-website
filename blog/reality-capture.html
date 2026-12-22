@@ -1,44 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>التقاط الواقع (Reality Capture) | Rageomatics</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <style>body { font-family: 'Cairo', sans-serif; }</style>
-</head>
-<body class="bg-gray-50 text-gray-800">
-    <header class="bg-slate-900 text-white py-6 shadow-md">
-        <div class="container mx-auto px-4 flex justify-between items-center">
-            <h1 class="text-2xl font-bold text-orange-500">RAGEOMATICS</h1>
-            <a href="index.html" class="text-gray-300 hover:text-white">العودة للمدونة</a>
-        </div>
-    </header>
-
-    <main class="container mx-auto px-4 py-10 max-w-4xl">
-        <article class="bg-white p-8 rounded-lg shadow-lg">
-            <h1 class="text-3xl font-bold text-slate-900 mb-4">التقاط الواقع (Reality Capture): لماذا يتفوق المسح بالليزر والدرون على الطرق التقليدية؟</h1>
-            <p class="text-gray-500 mb-8 border-b pb-4">تاريخ النشر: 25 مارس 2026 | الكاتب: م. رمزي الحكيمي</p>
-            
-            <div class="prose lg:prose-xl text-gray-700 leading-relaxed space-y-6">
-                <p>تتطور علوم البيانات الجيومكانية بسرعة مذهلة. في عام 2026، انتقلت تقنيات "التقاط الواقع" (Reality Capture) من مجرد مشاريع تجريبية إلى أعمال تشغيلية اعتيادية (Business-as-usual).</p>
-
-                <h3 class="text-xl font-bold text-slate-800 mt-6">الدمج بين تقنيات LiDAR والتصوير الجوي</h3>
-                <p>يشهد القطاع الهندسي طلباً متزايداً على المسح المدمج الذي يجمع بين التصوير الجوي بتقنية 360 درجة وأنظمة المسح بالليزر (LiDAR) في عملية مسحية واحدة. يوفر هذا الدمج سحباً نقطية (Point Clouds) فائقة الدقة تستخدم في الأعمال الهندسية، مما يقلل بشكل كبير من الوقت المستغرق في الموقع ويوفر رؤية غنية لتخطيط وتصميم المشاريع.</p>
-
-                <h3 class="text-xl font-bold text-slate-800 mt-6">أهمية التقاط الواقع في إدارة المشاريع</h3>
-                <p>يتميز الاعتماد على الطائرات بدون طيار (UAVs) وتقنيات المسح المتقدمة بعدة مزايا تنافسية، أبرزها:</p>
-                <ul class="list-disc list-inside space-y-2 ml-4">
-                    <li>إجراء مسوحات أسرع وأكثر أماناً، خاصة في الممرات عالية المخاطر والمناطق الحضرية المزدحمة.</li>
-                    <li>دعم اتخاذ قرارات أفضل في مراجعات التصميم الهندسية وتنسيق مواقع البناء.</li>
-                    <li>إنشاء مسارات تدقيق قوية لضمان الامتثال للمعايير الهندسية وتعزيز الثقة مع أصحاب المصلحة.</li>
-                    <li>التحول من الخرائط ثنائية الأبعاد إلى النماذج ثلاثية الأبعاد الديناميكية (4D Models) التي تغذي التوائم الرقمية بشكل مباشر.</li>
-                </ul>
-
-                <p class="font-bold mt-8 text-orange-600">في مؤسسة Rageomatics، نضع بين أيديكم أحدث تقنيات الرفع المساحي باستخدام طائرات الدرون لإنتاج نماذج تضاريس دقيقة (DEM) وخرائط كنتورية تسهم في إنجاح مشاريعكم التنموية وتقليل الهدر في الوقت والميزانية.</p>
-            </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>التقاط الواقع: لماذا يتفوق المسح بالليزر والدرون على الطرق التقليدية؟ | RAGEOMATICS</title>
+    <meta
+      name="description"
+      content="أصبح التقاط الواقع باستخدام طائرات الدرون وتقنية (LiDAR) هو المعيار الأساسي."
+    />
+    <link rel="canonical" href="https://www.rageomatics.me/blog/reality-capture.html" />
+    <link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/reality-capture.html" />
+    <link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/reality-capture.html" />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://www.rageomatics.me/blog/reality-capture.html"
+    />
+    <meta
+      property="og:title"
+      content="التقاط الواقع: لماذا يتفوق المسح بالليزر والدرون على الطرق التقليدية؟ | RAGEOMATICS"
+    />
+    <meta
+      property="og:description"
+      content="أصبح التقاط الواقع باستخدام طائرات الدرون وتقنية (LiDAR) هو المعيار الأساسي."
+    />
+    <meta property="og:url" content="https://www.rageomatics.me/blog/reality-capture.html" />
+    <meta property="og:image" content="https://www.rageomatics.me/assets/previews/gps15.jpg" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="ar_YE" />
+    <meta property="og:site_name" content="RAGEOMATICS" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="التقاط الواقع: لماذا يتفوق المسح بالليزر والدرون على الطرق التقليدية؟ | RAGEOMATICS"
+    />
+    <meta
+      name="twitter:description"
+      content="أصبح التقاط الواقع باستخدام طائرات الدرون وتقنية (LiDAR) هو المعيار الأساسي."
+    />
+    <meta name="twitter:image" content="https://www.rageomatics.me/assets/previews/gps15.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://www.rageomatics.me/#business",
+            "name": "RAGEOMATICS",
+            "url": "https://www.rageomatics.me/",
+            "logo": "https://www.rageomatics.me/assets/brand/mark.svg",
+            "image": "https://www.rageomatics.me/assets/previews/hero-background.jpg",
+            "telephone": "+967771305123",
+            "email": "ramzi@rageomatics.me",
+            "address": { "@type": "PostalAddress", "addressLocality": "مأرب", "addressCountry": "YE" },
+            "sameAs": [
+              "https://www.facebook.com/rageomatics2026/",
+              "https://www.youtube.com/@RAGEOMATICS"
+            ],
+            "employee": { "@id": "https://www.rageomatics.me/#ramzi" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.rageomatics.me/#ramzi",
+            "name": "رمزي الحكيمي",
+            "jobTitle": "مهندس أول في نظم المعلومات الجغرافية والذكاء الجيومكاني وتصميم الطرق",
+            "url": "https://www.rageomatics.me/about.html",
+            "worksFor": { "@id": "https://www.rageomatics.me/#business" },
+            "sameAs": [
+              "https://www.upwork.com/freelancers/~01417a81be10f97ca5",
+              "https://www.linkedin.com/in/ramzi-al-hakimi",
+              "https://github.com/alhakimi2025",
+              "https://orcid.org/0009-0000-6784-9373"
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="icon" href="../assets/brand/mark.svg" />
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <script type="module" src="../assets/js/site.js"></script>
+  </head>
+  <body>
+    <main id="content">
+      <div class="container article collection">
+        <a class="back" href="./">المدونة الهندسية</a>
+        <article>
+          <p class="eyebrow">الرفع المساحي · الدرون</p>
+          <h1>التقاط الواقع: لماذا يتفوق المسح بالليزر والدرون على الطرق التقليدية؟</h1>
+          <p>
+            م. رمزي الحكيمي ·
+            <time>2026-03-25</time>
+            · 1 دقيقة للقراءة
+          </p>
+          <img loading="lazy" src="../assets/previews/gps15.jpg" alt="" />
+          <div>
+            <p>
+              تتطور علوم البيانات الجيومكانية بسرعة مذهلة. في عام 2026، انتقلت تقنيات "التقاط الواقع" من
+              مجرد مشاريع تجريبية إلى أعمال تشغيلية اعتيادية.
+            </p>
+            <h2>الدمج بين المسح بالليزر والتصوير الجوي</h2>
+            <p>
+              يشهد القطاع الهندسي طلباً متزايداً على المسح المدمج الذي يجمع بين التصوير الجوي بتقنية 360
+              درجة وأنظمة المسح بالليزر (LiDAR) في عملية مسحية واحدة. يوفر هذا الدمج سحباً نقطية (Point
+              Clouds) فائقة الدقة تستخدم في الأعمال الهندسية، مما يقلل بشكل كبير من الوقت المستغرق في
+              الموقع ويوفر رؤية غنية لتخطيط وتصميم المشاريع.
+            </p>
+            <h2>أهمية التقاط الواقع في إدارة المشاريع</h2>
+            <p>
+              يتميز الاعتماد على الطائرات بدون طيار (UAVs) وتقنيات المسح المتقدمة بعدة مزايا تنافسية،
+              أبرزها:
+            </p>
+            <ul>
+              <li>
+                إجراء مسوحات أسرع وأكثر أماناً، خاصة في الممرات عالية المخاطر والمناطق الحضرية المزدحمة.
+              </li>
+              <li>دعم اتخاذ قرارات أفضل في مراجعات التصميم الهندسية وتنسيق مواقع البناء.</li>
+              <li>
+                إنشاء مسارات تدقيق قوية لضمان الامتثال للمعايير الهندسية وتعزيز الثقة مع أصحاب المصلحة.
+              </li>
+              <li>
+                التحول من الخرائط ثنائية الأبعاد إلى النماذج ثلاثية الأبعاد الديناميكية (4D Models) التي
+                تغذي التوائم الرقمية بشكل مباشر.
+              </li>
+            </ul>
+            <p>
+              في مؤسسة Rageomatics، نضع بين أيديكم أحدث تقنيات الرفع المساحي باستخدام طائرات الدرون
+              لإنتاج نماذج تضاريس دقيقة (DEM) وخرائط كنتورية تسهم في إنجاح مشاريعكم التنموية وتقليل الهدر
+              في الوقت والميزانية.
+            </p>
+          </div>
         </article>
+        <div class="actions">
+          <a class="btn" href="../contact.html">اطلب تسعيرة</a>
+          <a class="btn secondary" href="./">المدونة الهندسية</a>
+        </div>
+      </div>
     </main>
-</body>
+  </body>
 </html>

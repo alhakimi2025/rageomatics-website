@@ -1,3 +1,4 @@
+# All Arabic and English pages are public.
 User-agent: *
 Allow: /
 

@@ -1,80 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>المدونة | RAGEOMATICS</title>
-  <meta name="description" content="مقالات هندسية وجيوماتكس من RAGEOMATICS حول Civil 3D وArcGIS Pro والرفع المساحي والهيدرولوجيا." />
-
-  <link rel="canonical" href="https://www.rageomatics.me/blog/" />
-  <link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/" />
-  <link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/" />
-
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/site.css" />
-</head>
-<body>
-  <a class="skip-link" href="#content">تخطي إلى المحتوى</a>
-
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="../index.html">
-        <img src="../images/logo.png" alt="RAGEOMATICS Logo" onerror="this.src='https://placehold.co/88x44/f59e0b/ffffff?text=RA'">
-        <span>RAGEOMATICS</span>
-      </a>
-      <nav class="nav-links" aria-label="التنقل الرئيسي">
-        <a href="../index.html">الرئيسية</a>
-        <a href="../about.html">من نحن</a>
-        <a href="../projects/index.html">المشاريع</a>
-        <a href="../contact.html">تواصل</a>
-        <a class="btn" href="https://wa.me/967771305123" target="_blank" rel="noopener">واتساب</a>
-        <a href="../en/blog/index.html">EN</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="content">
-    <section class="hero">
-      <div class="container">
-        <h1>المدونة</h1>
-        <p>محتوى هندسي مبسط يساعد العملاء والمهندسين على فهم الخدمات والمخرجات.</p>
-      </div>
-    </section>
-
-    <section class="container" style="padding:24px 0;">
-      <div id="posts" class="card-grid"></div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container" style="text-align:center;">
-      <div style="font-weight:900;">RAGEOMATICS</div>
-      <p class="small">© <span data-year></span> آر إي جيوماتكس. جميع الحقوق محفوظة.</p>
-    </div>
-  </footer>
-
-  <script src="../assets/js/site.js" defer></script>
-  <script defer>
-    (async function(){
-      const el = document.getElementById('posts');
-      let posts = [];
-      try {
-        const res = await fetch('../data/posts.json', { cache: 'no-store' });
-        posts = await res.json();
-      } catch(e){
-        el.innerHTML = '<div class="card">تعذر تحميل المقالات.</div>';
-        return;
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>المدونة الهندسية | RAGEOMATICS</title>
+    <meta
+      name="description"
+      content="مقالات عملية عن المسح الميداني ونظم المعلومات الجغرافية والذكاء الجيومكاني في مشاريع البنية التحتية."
+    />
+    <link rel="canonical" href="https://www.rageomatics.me/blog/" />
+    <link rel="alternate" hreflang="ar" href="https://www.rageomatics.me/blog/" />
+    <link rel="alternate" hreflang="en" href="https://www.rageomatics.me/en/blog/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.rageomatics.me/blog/" />
+    <meta property="og:title" content="المدونة الهندسية | RAGEOMATICS" />
+    <meta
+      property="og:description"
+      content="مقالات عملية عن المسح الميداني ونظم المعلومات الجغرافية والذكاء الجيومكاني في مشاريع البنية التحتية."
+    />
+    <meta property="og:url" content="https://www.rageomatics.me/blog/" />
+    <meta property="og:image" content="https://www.rageomatics.me/assets/previews/hero-background.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_YE" />
+    <meta property="og:site_name" content="RAGEOMATICS" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="المدونة الهندسية | RAGEOMATICS" />
+    <meta
+      name="twitter:description"
+      content="مقالات عملية عن المسح الميداني ونظم المعلومات الجغرافية والذكاء الجيومكاني في مشاريع البنية التحتية."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.rageomatics.me/assets/previews/hero-background.jpg"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://www.rageomatics.me/#business",
+            "name": "RAGEOMATICS",
+            "url": "https://www.rageomatics.me/",
+            "logo": "https://www.rageomatics.me/assets/brand/mark.svg",
+            "image": "https://www.rageomatics.me/assets/previews/hero-background.jpg",
+            "telephone": "+967771305123",
+            "email": "ramzi@rageomatics.me",
+            "address": { "@type": "PostalAddress", "addressLocality": "مأرب", "addressCountry": "YE" },
+            "sameAs": [
+              "https://www.facebook.com/rageomatics2026/",
+              "https://www.youtube.com/@RAGEOMATICS"
+            ],
+            "employee": { "@id": "https://www.rageomatics.me/#ramzi" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.rageomatics.me/#ramzi",
+            "name": "رمزي الحكيمي",
+            "jobTitle": "مهندس أول في نظم المعلومات الجغرافية والذكاء الجيومكاني وتصميم الطرق",
+            "url": "https://www.rageomatics.me/about.html",
+            "worksFor": { "@id": "https://www.rageomatics.me/#business" },
+            "sameAs": [
+              "https://www.upwork.com/freelancers/~01417a81be10f97ca5",
+              "https://www.linkedin.com/in/ramzi-al-hakimi",
+              "https://github.com/alhakimi2025",
+              "https://orcid.org/0009-0000-6784-9373"
+            ]
+          }
+        ]
       }
-
-      el.innerHTML = posts.map(p => `
-        <article class="card span-6">
-          <h2 style="margin:0 0 6px; font-size:20px;">${p.title_ar}</h2>
-          <div class="muted">${p.date} • ${(p.tags||[]).join('، ')}</div>
-          <p class="muted" style="margin-top:10px;">${p.excerpt_ar}</p>
-          <a class="btn" href="${p.url_ar}" style="margin-top:10px;">اقرأ المقال</a>
-        </article>
-      `).join('') || '<div class="card">لا توجد مقالات بعد.</div>';
-    })();
-  </script>
-</body>
+    </script>
+    <link rel="icon" href="../assets/brand/mark.svg" />
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <script type="module" src="../assets/js/site.js"></script>
+  </head>
+  <body>
+    <main id="content">
+      <section class="hero inner">
+        <div class="container">
+          <p class="eyebrow">المعرفة والخبرة</p>
+          <h1>المدونة الهندسية</h1>
+          <p class="lead">
+            مقالات عملية عن المسح الميداني ونظم المعلومات الجغرافية والذكاء الجيومكاني في مشاريع البنية
+            التحتية.
+          </p>
+        </div>
+      </section>
+      <section class="container collection"><div id="posts" class="card-grid"></div></section>
+    </main>
+  </body>
 </html>
