@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "road-design",
+    "icon": "road",
+    "en": {
+      "title": "Road Design",
+      "description": "Horizontal and vertical alignments, cross-sections and earthwork quantities in Civil 3D."
+    },
+    "ar": {
+      "title": "تصميم الطرق",
+      "description": "تصميم المحاور الأفقية والرأسية والمقاطع العرضية وحساب كميات الحفر والردم بسيفيل ثري دي."
+    }
+  },
+  {
+    "slug": "gis",
+    "icon": "layers",
+    "en": {
+      "title": "GIS & GeoAI",
+      "description": "Building extraction, spatial databases and thematic maps for urban planning."
+    },
+    "ar": {
+      "title": "نظم المعلومات والذكاء الجيومكاني",
+      "description": "استخراج بصمات المباني وبناء قواعد البيانات المكانية وإعداد خرائط التخطيط الحضري."
+    }
+  },
+  {
+    "slug": "hydrology",
+    "icon": "water",
+    "en": {
+      "title": "Hydrology & Drainage",
+      "description": "Catchment delineation, flow analysis and culvert design for road crossings."
+    },
+    "ar": {
+      "title": "الهيدرولوجيا وتصريف السيول",
+      "description": "تحديد أحواض التصريف وتحليل مسارات الجريان وتصميم عبّارات الطرق."
+    }
+  },
+  {
+    "slug": "surveying",
+    "icon": "survey",
+    "en": {
+      "title": "Field Surveying",
+      "description": "GNSS and total station surveys, terrain models and construction setting out."
+    },
+    "ar": {
+      "title": "الرفع المساحي الميداني",
+      "description": "رصد النقاط بالأقمار الصناعية والمحطة الشاملة ونمذجة التضاريس وتوقيع المحاور."
+    }
+  },
+  {
+    "slug": "disputes",
+    "icon": "parcel",
+    "en": {
+      "title": "Cadastral Mapping",
+      "description": "Compare deed boundaries with field measurements to document land disputes."
+    },
+    "ar": {
+      "title": "الخرائط العقارية وتحديد الحدود",
+      "description": "مطابقة حدود الصكوك مع القياسات الميدانية وتوثيق التداخلات لدعم حل النزاعات."
+    }
+  },
+  {
+    "slug": "high-res-images",
+    "icon": "globe",
+    "en": {
+      "title": "Satellite Imagery",
+      "description": "Georeferenced basemaps and historical imagery analysis to track land use changes."
+    },
+    "ar": {
+      "title": "الصور الفضائية",
+      "description": "إعداد خرائط أساس مصححة جغرافيًا وتحليل الصور التاريخية لرصد تغير استخدامات الأراضي."
+    }
+  }
+]

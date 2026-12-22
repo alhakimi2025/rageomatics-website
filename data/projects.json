@@ -1,26 +1,112 @@
 [
   {
-    "id": "ring-road-west",
-    "title_ar": "طريق الدائري الغربي",
-    "title_en": "Western Ring Road",
-    "category": "Civil 3D",
-    "year": "2024",
-    "location_ar": "مأرب - اليمن",
-    "location_en": "Marib, Yemen",
-    "image": "../images/st35-2017.jpg",
-    "excerpt_ar": "تصميم مسار وبروفايل ومقاطع عرضية وحساب كميات وفق معايير هندسية.",
-    "excerpt_en": "Alignment/profile/cross-sections and quantity takeoff aligned with engineering standards."
+    "slug": "digitization",
+    "category": "gis",
+    "image": "assets/previews/Building_footprints_marib.jpg",
+    "en": {
+      "title": "Urban Road & Building Digitization",
+      "description": "Trace streets and building footprints on georeferenced imagery. Separate road centerlines from building polygons so planners can inspect access to each block."
+    },
+    "ar": {
+      "title": "رقمنة الطرق والمباني الحضرية",
+      "description": "تتبّع الشوارع وبصمات المباني على صور مصححة جغرافيًا، وفصل محاور الطرق عن مضلعات المباني لدراسة وصول الطرق إلى كل مربع سكني."
+    }
   },
   {
-    "id": "building-footprints",
-    "title_ar": "بصمة المباني (AI)",
-    "title_en": "Building Footprints (AI)",
-    "category": "GIS",
-    "year": "2025",
-    "location_ar": "مأرب - اليمن",
-    "location_en": "Marib, Yemen",
-    "image": "../images/Building_footprints_marib.png",
-    "excerpt_ar": "استخراج بصمات المباني وتحديث قواعد بيانات مكانية لدعم التخطيط.",
-    "excerpt_en": "Extracting building footprints and updating geodatabases to support planning."
+    "slug": "masterplan",
+    "category": "survey",
+    "image": "assets/previews/city-alher2.jpg",
+    "en": {
+      "title": "3D Residential City Masterplan",
+      "description": "Bring residential blocks, street corridors and public space into one 3D model to review building distribution and neighborhood connections."
+    },
+    "ar": {
+      "title": "المخطط العام ثلاثي الأبعاد لمدينة سكنية",
+      "description": "دمج الكتل السكنية وممرات الشوارع والفراغات العامة في نموذج ثلاثي الأبعاد لمراجعة توزيع المباني وترابط الأحياء."
+    }
+  },
+  {
+    "slug": "upgrading",
+    "category": "civil",
+    "image": "assets/previews/st35-2017b.jpg",
+    "en": {
+      "title": "Urban Road Network Upgrading",
+      "description": "Compare existing streets with proposed connections. Review junction spacing and transitions between upgraded roads and the surrounding network."
+    },
+    "ar": {
+      "title": "تطوير شبكة الطرق الحضرية",
+      "description": "مقارنة الشوارع القائمة بالوصلات المقترحة ومراجعة المسافات بين التقاطعات وانتقال الحركة إلى شبكة الطرق المحيطة."
+    },
+    "comparison": {
+      "before": "assets/road-before.svg",
+      "after": "assets/road-after.svg"
+    }
+  },
+  {
+    "slug": "cadastre",
+    "category": "survey",
+    "image": "assets/previews/gps15.jpg",
+    "en": {
+      "title": "Geometric Road Design & Cadastral Mapping",
+      "description": "Overlay the proposed right-of-way on surveyed parcel boundaries. Map intersections with private land for review before setting out the route."
+    },
+    "ar": {
+      "title": "التصميم الهندسي للطرق والخرائط العقارية",
+      "description": "إسقاط حرم الطريق المقترح على حدود القطع المرفوعة ميدانيًا وتحديد مواضع التداخل مع الملكيات قبل توقيع المسار."
+    }
+  },
+  {
+    "slug": "sections",
+    "category": "civil",
+    "image": "assets/previews/st35-2017.jpg",
+    "en": {
+      "title": "Civil 3D Alignment, Profile & Cross-Sections",
+      "description": "Build a corridor from the horizontal alignment and profile. Sample cross-sections along the route to compare design levels against the surveyed ground."
+    },
+    "ar": {
+      "title": "المحور والقطاع الطولي والمقاطع العرضية بسيفيل ثري دي",
+      "description": "بناء نموذج الطريق من المحور الأفقي والقطاع الطولي واستخراج مقاطع عرضية لمقارنة مناسيب التصميم بسطح الأرض المرفوع."
+    }
+  },
+  {
+    "slug": "change",
+    "category": "gis",
+    "image": "assets/previews/hero-background.jpg",
+    "en": {
+      "title": "Historical Imagery Change Analysis",
+      "description": "Register imagery from different dates to a common reference. Compare building extents and road coverage to distinguish urban growth from image offsets."
+    },
+    "ar": {
+      "title": "تحليل التغير بالصور التاريخية",
+      "description": "توحيد المرجع المكاني لصور من تواريخ مختلفة ومقارنة امتداد المباني والطرق لتمييز النمو العمراني عن إزاحة الصور."
+    }
+  },
+  {
+    "slug": "culvert",
+    "category": "water",
+    "image": "assets/previews/culvert.svg",
+    "en": {
+      "title": "Wadi Drainage & 5 × (4 × 4 m) Box Culvert Hydrologic Design",
+      "description": "Delineate the upstream catchment and trace runoff to the road crossing. Evaluate peak flow for a five-cell box culvert with 4 × 4 m openings."
+    },
+    "ar": {
+      "title": "تصريف الوادي والتصميم الهيدرولوجي لعبّارة من خمس فتحات (٤ × ٤ م)",
+      "description": "تحديد حوض التصريف وتتبع الجريان إلى نقطة تقاطع الوادي مع الطريق ودراسة ذروة التدفق لعبّارة صندوقية بخمس فتحات أبعاد كل منها ٤ × ٤ م."
+    },
+    "contextImage": "assets/previews/Leveling-and-sloping-works.jpg"
+  },
+  {
+    "slug": "ramps",
+    "category": "civil",
+    "image": "assets/previews/ramps.svg",
+    "en": {
+      "title": "Multi-Level Ramp Swept-Path Simulation",
+      "description": "Simulate vehicle turns between ramp levels. Compare wheel tracks and body overhang with curbs and barriers to identify clearance conflicts."
+    },
+    "ar": {
+      "title": "محاكاة حركة المركبات على منحدرات متعددة المستويات",
+      "description": "محاكاة انعطاف المركبات بين مستويات المنحدر ومقارنة مسار العجلات وبروز هيكل المركبة مع الأرصفة والحواجز لتحديد مواضع التعارض."
+    },
+    "contextImage": "assets/previews/city-alher1.jpg"
   }
 ]

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#204055"/></pattern></defs>
+<rect width="640" height="390" fill="#0a1c30"/>
+<rect width="640" height="390" fill="url(#grid)"/>
+<defs><path id="ramp" d="M-40 306H437A105 105 0 1 0 332 201C332 318 249 356 184 431"/>
+<g id="lanes" fill="none"><use href="#ramp" stroke="#7192a4" stroke-width="96"/><use href="#ramp" stroke="#162a41" stroke-width="90"/><use href="#ramp" stroke="#d6edff" stroke-width="2" stroke-dasharray="16 15"/></g>
+<g id="truck" stroke="#ffcf73" stroke-width="1.6"><rect x="-27" y="-10" width="38" height="20" rx="3" fill="#8c501c"/><rect x="13" y="-10" width="14" height="20" rx="3" fill="#f59e0b"/></g></defs>
+<g transform="rotate(-13 320 195)">
+<use href="#lanes"/>
+<path d="M-50 130H148A110 110 0 0 1 258 240V510" fill="none" stroke="#06b6d4" stroke-width="26" opacity=".55"/>
+<path d="M-40 328H437A127 127 0 1 0 310 201" fill="none" stroke="#f59e0b" stroke-width="27" opacity=".42"/>
+<path d="M-40 328H437A127 127 0 1 0 310 201" fill="none" stroke="#ffd573" stroke-width="2"/>
+<use href="#truck" transform="translate(107 328)"/><use href="#truck" transform="translate(438 328)"/><use href="#truck" transform="translate(564 201) rotate(-90)"/><use href="#truck" transform="translate(437 74) rotate(180)"/>
+</g>
+</svg>
